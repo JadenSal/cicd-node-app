@@ -1,0 +1,20 @@
+{
+  "name": "cicd-node-app",
+  "version": "1.0.0",
+  "description": "Express app deployed to ECS Fargate through a secured GitHub Actions pipeline",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --ci"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
